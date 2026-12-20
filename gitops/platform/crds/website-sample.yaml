@@ -1,0 +1,11 @@
+apiVersion: lab.edenops.io/v1alpha1
+kind: Website
+metadata:
+  name: edenops
+  namespace: default
+  annotations:
+    argocd.argoproj.io/sync-wave: "0"
+    argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
+spec:
+  url: https://edenops.example
+  replicas: 2
