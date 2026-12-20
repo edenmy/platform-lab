@@ -1,0 +1,4 @@
+argo-lab-config
+.terraform/
+*.tfstate
+*.tfstate.*
