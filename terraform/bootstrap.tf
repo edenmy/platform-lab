@@ -1,6 +1,6 @@
 variable "gitops_repo" {
   type    = string
-  default = "https://github.com/edenmy/argo-lab-gitops.git"
+  default = "https://github.com/edenmy/platform-lab.git"
 }
 
 resource "kubectl_manifest" "root_app" {
@@ -17,7 +17,7 @@ resource "kubectl_manifest" "root_app" {
       source:
         repoURL: ${var.gitops_repo}
         targetRevision: main
-        path: apps
+        path: gitops/apps
       destination:
         server: https://kubernetes.default.svc
         namespace: argocd
