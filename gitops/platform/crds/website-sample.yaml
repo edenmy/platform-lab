@@ -1,11 +1,11 @@
-apiVersion: lab.edenops.io/v1alpha1
+apiVersion: lab.opsidian.io/v1alpha1
 kind: Website
 metadata:
-  name: edenops
+  name: opsidian
   namespace: default
   annotations:
     argocd.argoproj.io/sync-wave: "0"
     argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
 spec:
-  url: https://edenops.example
+  url: https://opsidian.example
   replicas: 2
